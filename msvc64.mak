@@ -41,7 +41,7 @@ LFLAGS  = /nologo /entry:kilib_startUp /subsystem:windows
 # This SDK's CRT is itself built with /GS and keeps __security_cookie in
 # bufferoverflowu.lib, so it is needed even though our objects use /GS-.
 # Toolchains whose CRT carries the cookie can pass SECLIB= on the command line.
-SECLIB  = bufferoverflowu.lib
+#SECLIB  = bufferoverflowu.lib
 LIBS    = kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib \
           advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib \
           comctl32.lib lz32.lib version.lib $(SECLIB)
