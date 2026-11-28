@@ -35,7 +35,7 @@
 CC      = cl
 RC      = rc
 LINK    = link
-CFLAGS  = /nologo /W3 /O2 /DWIN32 /DNDEBUG /D_WINDOWS /D_MBCS /DSTRICT /MT /GS- /GR- /I.
+CFLAGS  = /nologo /W3 /O2 /DWIN32 /DNDEBUG /D_WINDOWS /D_MBCS /DSTRICT /MT /GS- /GR- /I. $(CEXTRA)
 RCFLAGS = /l 0x411 /d NDEBUG /d WIN64
 LFLAGS  = /nologo /entry:kilib_startUp /subsystem:windows
 # This SDK's CRT is itself built with /GS and keeps __security_cookie in
@@ -44,7 +44,7 @@ LFLAGS  = /nologo /entry:kilib_startUp /subsystem:windows
 #SECLIB  = bufferoverflowu.lib
 LIBS    = kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib \
           advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib \
-          comctl32.lib lz32.lib version.lib $(SECLIB)
+          comctl32.lib lz32.lib version.lib $(SECLIB) $(LEXTRA)
 !IFDEF OUTDIR
 OBJDIR  = tmp\$(OUTDIR)
 !ELSE
