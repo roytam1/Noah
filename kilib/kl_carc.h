@@ -223,11 +223,11 @@
 #endif
 
 // STRUCTURES
-#if defined(__BORLANDC__)
+/*#if defined(__BORLANDC__)
 #pragma option -a-
 #else
 #pragma pack(1)
-#endif
+#endif*/
 
 typedef	HGLOBAL	HARCHIVE;
 
@@ -272,11 +272,11 @@ typedef struct {
 } EXTRACTINGINFOEX, *LPEXTRACTINGINFOEX;
 #endif
 
-#if !defined(__BORLANDC__)
+/*#if !defined(__BORLANDC__)
 #pragma pack()
 #else
 #pragma option -a.
-#endif
+#endif*/
 
 #if !defined(__BORLANDC__)
 #define	_export
